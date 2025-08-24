@@ -1,0 +1,1 @@
+print(float(input("Enter val1: "))-float(input("Enter val2: ")))

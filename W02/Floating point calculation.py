@@ -1,0 +1,1 @@
+print( 5.345 * float(int(10)**int(5)) + 2.14*float(int(10)**int(2)))
